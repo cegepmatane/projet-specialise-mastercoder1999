@@ -1,6 +1,6 @@
 [
-{"nom":"godot","repo":"godotengine/godot", "stars":121202,"forks":27723, "issues":19170},
-{"nom":"bevy","repo":"bevyengine/bevy", "stars":50103,"forks":5119, "issues":3607},
-{"nom":"stride","repo":"stride3d/stride", "stars":7976,"forks":1198, "issues":701},
-{"nom":"defold","repo":"defold/defold", "stars":6503,"forks":476, "issues":891}
+{"nom":"godot","repo":"godotengine/godot", "stars":121650,"forks":27824, "issues":19286},
+{"nom":"bevy","repo":"bevyengine/bevy", "stars":50264,"forks":5154, "issues":3629},
+{"nom":"stride","repo":"stride3d/stride", "stars":7987,"forks":1210, "issues":680},
+{"nom":"defold","repo":"defold/defold", "stars":6518,"forks":478, "issues":890}
 ]
