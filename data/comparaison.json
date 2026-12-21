@@ -1,6 +1,6 @@
 [
-{"nom":"null","repo":"godotengine/godot", "stars":null,"forks":null, "issues":null},
-{"nom":"null","repo":"bevyengine/bevy", "stars":null,"forks":null, "issues":null},
-{"nom":"null","repo":"stride3d/stride", "stars":null,"forks":null, "issues":null},
-{"nom":"null","repo":"defold/defold", "stars":null,"forks":null, "issues":null}
+{"nom":"godot","repo":"godotengine/godot", "stars":122589,"forks":28070, "issues":19299},
+{"nom":"bevy","repo":"bevyengine/bevy", "stars":50660,"forks":5221, "issues":3663},
+{"nom":"stride","repo":"stride3d/stride", "stars":8020,"forks":1219, "issues":678},
+{"nom":"defold","repo":"defold/defold", "stars":6535,"forks":486, "issues":884}
 ]
